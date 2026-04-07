@@ -1,0 +1,10 @@
+name: "Email Triage"
+description: "An environment for triaging, categorizing, replying, and forwarding emails."
+version: "1.0.0"
+tasks:
+  - id: "easy"
+    description: "Categorize a clear customer support email into the correct category (e.g., 'refund', 'technical_support')."
+  - id: "medium"
+    description: "Draft a polite response to a user complaint using information provided in the knowledge base."
+  - id: "hard"
+    description: "Triage a chain of emails, extract multiple action items, and forward to 2 different internal email addresses based on their roles."

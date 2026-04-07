@@ -1,0 +1,13 @@
+Warning: OPENAI_API_KEY not found. Using Mock Agent for baseline testing.
+
+--- Running Task: easy ---
+Step 1 Action: categorize
+Task completed. Final Reward: 1.0
+
+--- Running Task: medium ---
+Step 1 Action: reply
+Task completed. Final Reward: 1.0
+
+--- Running Task: hard ---
+Step 1 Action: forward
+Task completed. Final Reward: 1.0
